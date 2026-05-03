@@ -132,46 +132,99 @@ export const projects: Project[] = [
   },
   {
     id: '4',
-    title: 'Fashion Forward',
-    category: 'editorial',
-    year: '2023',
-    slug: 'fashion-forward',
-    // Photo by Yigit ARISOY on Unsplash
-    coverImage: 'https://images.unsplash.com/photo-1682232568244-edbb92614c2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MDA2OTF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NjI3Njk1NjZ8&ixlib=rb-4.1.0&q=80&w=1080',
-    description: 'An editorial series exploring contemporary fashion through bold compositions and dramatic lighting. Shot on location and in studio.',
-    client: 'Vogue',
-    camera: 'Phase One XF IQ4',
-    location: 'New York & Paris',
-    images: [
-      {
-        id: '4-1',
-        // Photo by Cord Allman on Unsplash
-        src: 'https://images.unsplash.com/photo-1730724620317-2b806898bdda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MDA2OTF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NjI3Njk1NjZ8&ixlib=rb-4.1.0&q=80&w=1080',
-        alt: 'Fashion editorial portrait',
-        aspectRatio: 'portrait'
-      },
-      {
-        id: '4-2',
-        // Photo by Happy Face Emoji on Unsplash
-        src: 'https://images.unsplash.com/photo-1704137892949-e480ceaebe24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MDA2OTF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NjI3Njk1Njd8&ixlib=rb-4.1.0&q=80&w=1080',
-        alt: 'Model in dramatic lighting',
-        aspectRatio: 'portrait'
-      },
-      {
-        id: '4-3',
-        // Photo by Lawrence Krowdeed on Unsplash
-        src: 'https://images.unsplash.com/photo-1631970283992-6b57250a4a29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MDA2OTF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NjI3Njk1Njd8&ixlib=rb-4.1.0&q=80&w=1080',
-        alt: 'Fashion photography in urban setting',
-        aspectRatio: 'landscape'
-      },
-      {
-        id: '4-4',
-        // Photo by Ayo Ogunseinde on Unsplash
-        src: 'https://images.unsplash.com/photo-1540513325222-55b3afd3ed5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MDA2OTF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NjI3Njk1Njh8&ixlib=rb-4.1.0&q=80&w=1080',
-        alt: 'Editorial fashion portrait',
-        aspectRatio: 'portrait'
-      }
-    ]
+    title: 'Customer Tuning Project',
+    category: 'design',
+    year: '2020',
+    slug: 'customer-tuning',
+    coverImage: 'https://static.wixstatic.com/media/50b2d9_fce3469a4e52468f8732abbaf562b64d~mv2.png/v1/fill/w_1600,h_632,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Group%2013.png',
+    description: 'A pre-development project at Siemens Healthineers enabling CT customers to install components and complete CT calibration on their own — reducing service-engineer travel during the pandemic.',
+    client: 'Shanghai Siemens Healthineers, CTC R&D',
+    location: 'Shanghai, CN',
+    images: [],
+    caseStudy: {
+      role: 'UX Research & Design Intern',
+      duration: '20 weeks (Aug 2020 – Dec 2020)',
+      team: 'Shanghai Siemens Healthineers, CTC R&D',
+      tools: 'Miro, Adobe XD, Adobe Pr, Procreate',
+      outcomes: [
+        'Reduced average phantom installation time from 25 mins to 15 mins',
+        'Increased one-time success rate to over 90%',
+      ],
+      description:
+        'Provided users with clear guidance to install all components and complete CT calibration, enabling timely upgrades under pandemic travel restrictions and saving SH significant travel costs.',
+      blocks: [
+        { type: 'heading', level: 2, text: 'The Problem and Situation' },
+        { type: 'paragraph', text: 'CT tuning calibrates a CT scanner and its system to ensure the quality and accuracy of its images. Tuning usually follows a system upgrade or component replacement (e.g. CT tube), with frequency ranging from approximately six months to two years.' },
+        { type: 'paragraph', text: 'Tuning requires a corresponding quality-checking instrument called the SH Phantom. The whole process was operated by a Siemens customer service engineer who travels to the customer site.' },
+        { type: 'callout', title: 'Siemens Healthineers', text: 'During the pandemic it was difficult for service engineers to travel; quarantine and travel costs raised the price of every service call.' },
+        { type: 'callout', title: 'The Customers', text: 'CT became a key COVID diagnostic tool with greater workload, but customers struggled to get timely calibration and updates from on-site engineers.' },
+        { type: 'quote', text: 'We developed a product that enables users to tune their own CTs — making sure customers can keep their CT upgraded and tuned timely during the pandemic, while cutting business-travel costs tremendously for SH.' },
+
+        { type: 'heading', level: 2, text: 'Tackling the Problem' },
+        { type: 'paragraph', text: 'To get a holistic perspective we interviewed Project Managers, CT Technicians and CT Research Scientists, and worked across three workstreams:' },
+        { type: 'list', items: [
+          'Simplify component installation and provide intelligible step-by-step instructions to customers.',
+          'Collaborate with industrial designers to iterate the Phantom holder so it is easier to comprehend and install.',
+          'Collaborate with algorithm engineers and developers to design the upgrade-program interface, then run usability tests and iterate.',
+        ] },
+
+        { type: 'heading', level: 2, text: 'Research' },
+        { type: 'list', items: [
+          'Competitive Analysis — collected tuning information from GE, Philips and United Imaging.',
+          'Contextual Inquiries — observed technologists\' day-to-day work environment and tasks.',
+          'User Interviews — 5 interviews with in-house technologists to understand the tuning process.',
+          'Industry Site Visits — visited collaborative hospitals in Shanghai & Changshu, observed SH CTs in their working environment and how equipment was stored.',
+        ] },
+        { type: 'images', columns: 2, items: [
+          { src: 'https://static.wixstatic.com/media/50b2d9_147709ea68f1464b80aaf517374a1e58~mv2.png/v1/fill/w_900,h_500,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/image%2011.png', alt: 'Research insight 1' },
+          { src: 'https://static.wixstatic.com/media/50b2d9_c5c3a13244624116808160448a11b161~mv2.png/v1/fill/w_900,h_500,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/image%2012.png', alt: 'Research insight 2' },
+        ] },
+        { type: 'heading', level: 3, text: 'Insights' },
+        { type: 'paragraph', text: 'What we learned about the current tuning process: technologists rely on engineer expertise, the existing interface was designed for SH engineers (not customers), and engineers know the process so the UI lacks instructions.' },
+        { type: 'paragraph', text: 'What users face when tuning on their own: they may not know the process or how tuning works, and components may not be in the same room as the CT.' },
+        { type: 'paragraph', text: 'What we needed to provide: a detailed, IKEA-like assembly manual; mobile-first instructions so users can read while operating the CT; and clear progress indication of steps and current stage.' },
+
+        { type: 'heading', level: 2, text: 'Solution Details' },
+        { type: 'heading', level: 3, text: 'Pain Points' },
+        { type: 'list', items: [
+          'Heavy memory load remembering Phantom and Holder numbers.',
+          'Phantom is too heavy to hold — no spare hand for the tablet.',
+          'Hard to estimate tuning time in advance.',
+          'Each tuning is a re-learning process; intervals can be several months.',
+        ] },
+        { type: 'heading', level: 3, text: 'User Goals' },
+        { type: 'list', items: [
+          'Gather the right components in one go.',
+          'Correctly install the Phantom without a Siemens Healthineers customer engineer.',
+        ] },
+        { type: 'heading', level: 3, text: 'Storyboard' },
+        { type: 'image', width: 'wide', src: 'https://static.wixstatic.com/media/50b2d9_6252a37c92f34d7db0d482666693dcaa~mv2.png/v1/fill/w_1400,h_1083,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/storyboard-template-1%201.png', alt: 'Storyboard for the customer tuning flow' },
+        { type: 'heading', level: 3, text: 'User Flow' },
+        { type: 'image', width: 'wide', src: 'https://static.wixstatic.com/media/50b2d9_e2d16de9c622427cb420954aef6fc7b0~mv2.png/v1/fill/w_1400,h_1316,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/image%209.png', alt: 'User flow diagram' },
+
+        { type: 'heading', level: 2, text: 'Prototypes & Iterations' },
+        { type: 'heading', level: 3, text: 'Usability Test & Feedback' },
+        { type: 'images', columns: 2, items: [
+          { src: 'https://static.wixstatic.com/media/50b2d9_8cc2f4a2c9514a64a1b9d6f8f252b209~mv2.png/v1/fill/w_900,h_858,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_4096%201.png', alt: 'Usability testing photo' },
+          { src: 'https://static.wixstatic.com/media/50b2d9_6098dea25f2042de9ab701309a964899~mv2.png/v1/fill/w_900,h_429,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/image%2013.png', alt: 'Usability test summary' },
+        ] },
+        { type: 'paragraph', text: 'We conducted usability tests with four groups of inner and real users, from CT researchers at SH to CT technologists in cooperative hospitals. Participants performed the full tuning flow — collecting components, installing the Phantom, and running the automatic Phantom check. We recorded behavior and timing, and asked participants to think aloud.' },
+        { type: 'link', label: 'More details on the usability tests', href: 'https://drive.google.com/file/d/1_LC7UFeXRydiGvu55hdGjyD0PJ5Wv1RA/view?usp=sharing' },
+
+        { type: 'heading', level: 3, text: '01 — Components page' },
+        { type: 'paragraph', text: 'Memory load when locating the correct part was high. Some users assumed the phantom number and the holder number should match, and only paid attention to the Phantom number.' },
+        { type: 'quote', text: '“It\'s hard for me to remember the Phantom and Holder numbers.” / “I didn\'t even notice the two numbers were different — I assumed the matching Phantom and Holder would have the same number.”' },
+        { type: 'comparison',
+          before: { src: 'https://static.wixstatic.com/media/50b2d9_835df3212b064b4d83be5b9a44ab3545~mv2.png/v1/fill/w_900,h_643,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/50b2d9_835df3212b064b4d83be5b9a44ab3545~mv2.png', alt: 'Components page — before' },
+          after: { src: 'https://static.wixstatic.com/media/50b2d9_881fa89b90614172b78e022166fdd4a7~mv2.png/v1/fill/w_900,h_643,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/iteration%2001-%2002.png', alt: 'Components page — after' },
+        },
+
+        { type: 'heading', level: 3, text: '02 — Winged screw guidance' },
+        { type: 'paragraph', text: 'The winged screw should only be fastened when the Phantom is tilted; otherwise it should be left loose. Users found the required loosening operation counterintuitive.' },
+        { type: 'quote', text: '“I thought I should fasten the winged screw. I have no idea how it works but I assume every component should be fastened to its tightest.”' },
+        { type: 'paragraph', text: 'We added a dedicated page emphasizing not to fasten the winged screw, with clear visual cues for the correct state.' },
+      ],
+    },
   },
   {
     id: '5',

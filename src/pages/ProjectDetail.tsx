@@ -8,6 +8,7 @@ import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { getProjectBySlug } from '@/data/projects';
 import { ImageWithLightbox } from '@/components/portfolio/ImageWithLightbox';
 import { Lightbox } from '@/components/portfolio/Lightbox';
+import { CaseStudyContent } from '@/components/portfolio/CaseStudyContent';
 
 /**
  * Project detail page with hero image, gallery, and full-screen lightbox
@@ -129,22 +130,31 @@ export default function ProjectDetail() {
         </motion.div>
       </section>
 
+        {/* Case Study (if present) */}
+        {project.caseStudy && (
+          <section className="py-12 md:py-16">
+            <CaseStudyContent caseStudy={project.caseStudy} />
+          </section>
+        )}
+
         {/* Image Gallery - Edge to edge */}
-        <section className="py-12 md:py-16">
-          <div className="space-y-8 md:space-y-12">
-            {project.images.map((image, index) => (
-              <ScrollReveal key={image.id} delay={index * 0.1}>
-                <ImageWithLightbox
-                  image={image}
-                  onClick={() => openLightbox(index)}
-                  priority={index === 0}
-                  index={0}
-                  className="w-full"
-                />
-              </ScrollReveal>
-            ))}
-          </div>
-        </section>
+        {project.images.length > 0 && (
+          <section className="py-12 md:py-16">
+            <div className="space-y-8 md:space-y-12">
+              {project.images.map((image, index) => (
+                <ScrollReveal key={image.id} delay={index * 0.1}>
+                  <ImageWithLightbox
+                    image={image}
+                    onClick={() => openLightbox(index)}
+                    priority={index === 0}
+                    index={0}
+                    className="w-full"
+                  />
+                </ScrollReveal>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Lightbox */}
         <Lightbox
