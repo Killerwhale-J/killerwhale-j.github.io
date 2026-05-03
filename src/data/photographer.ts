@@ -22,7 +22,7 @@ Whether shaping a physical product or a digital interface, I aim for designs tha
     'Research Labs'
   ],
   education: 'MS Human Factors Engineering',
-  location: 'United States',
+  location: 'Shanghai, CN',
   email: 'shengjie_sjtu@163.com',
   phone: '+86 18217507907',
   availability: 'Currently open to new collaborations',
