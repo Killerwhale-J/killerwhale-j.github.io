@@ -8,6 +8,7 @@ import { ScrollReveal } from '@/components/ui/ScrollReveal';
 import { getProjectBySlug } from '@/data/projects';
 import { ImageWithLightbox } from '@/components/portfolio/ImageWithLightbox';
 import { Lightbox } from '@/components/portfolio/Lightbox';
+import { CaseStudyContent } from '@/components/portfolio/CaseStudyContent';
 
 /**
  * Project detail page with hero image, gallery, and full-screen lightbox
