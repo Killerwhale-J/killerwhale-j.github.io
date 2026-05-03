@@ -15,6 +15,27 @@ export interface ProjectImage {
   caption?: string;
 }
 
+export type CaseStudyBlock =
+  | { type: 'heading'; level?: 2 | 3 | 4; text: string }
+  | { type: 'paragraph'; text: string }
+  | { type: 'list'; items: string[] }
+  | { type: 'quote'; text: string }
+  | { type: 'image'; src: string; alt: string; caption?: string; width?: 'narrow' | 'wide' | 'full' }
+  | { type: 'images'; items: { src: string; alt: string; caption?: string }[]; columns?: 2 | 3 }
+  | { type: 'comparison'; before: { src: string; alt: string }; after: { src: string; alt: string } }
+  | { type: 'callout'; title?: string; text: string }
+  | { type: 'link'; label: string; href: string };
+
+export interface CaseStudy {
+  role?: string;
+  duration?: string;
+  team?: string;
+  tools?: string;
+  outcomes?: string[];
+  description?: string;
+  blocks: CaseStudyBlock[];
+}
+
 export interface Project {
   id: string;
   title: string;
@@ -27,6 +48,7 @@ export interface Project {
   camera?: string;
   location?: string;
   slug: string;
+  caseStudy?: CaseStudy;
 }
 
 export interface PhotographerInfo {
